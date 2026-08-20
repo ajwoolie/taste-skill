@@ -6,10 +6,25 @@ All notable changes to taste-skill live here. The repo follows SemVer-ish discip
 
 ## [Unreleased]
 
+### Added
+
+- **`web-design-guidelines`** (`skills/web-design-guidelines/SKILL.md`) - a style-agnostic standards floor that pairs with any aesthetic skill instead of competing with one. Every rule is a number or a binary condition.
+  - **Ten non-negotiables** as a gate: contrast, visible focus, keyboard reach, 24px targets, 320px reflow, labels, alt text, reduced motion, reserved space, full state coverage.
+  - **Measurable defaults** for breakpoints and containers, a 4px spacing scale with a proximity table, a 1.25 type scale with the line-height and tracking inverse rules, measure ranges per content type, and fluid `clamp()` guidance.
+  - **Color as a token architecture** (primitive -> semantic -> component), a contrast table mapped to WCAG SC numbers, "color never carries meaning alone", one elevation language per project, and dark mode as a designed palette rather than an inversion.
+  - **A state matrix** every interactive element must satisfy, a focus-ring spec, hit-target minimums, and loading indicators chosen by expected duration.
+  - **Forms, navigation, and data display in depth** - validation timing, error-message formula, `autocomplete` tokens, table alignment and semantics, narrow-viewport table strategy, pagination vs infinite scroll.
+  - **Motion tables** for duration and easing, the transform/opacity-only rule, the four reasons an animation is allowed to exist, and mandatory reduced-motion handling.
+  - **WCAG 2.2 AA baseline** including the 2.2 additions (2.4.11, 2.5.7, 2.5.8, 3.2.6, 3.3.7, 3.3.8) and a 15-minute manual test routine.
+  - **Performance budgets** with Core Web Vitals thresholds and per-asset weight caps.
+  - **BUILD and AUDIT modes**, a severity-ranked finding format, a review and fix order, and a pre-ship checklist.
+  - Covers the surfaces taste-skill declares out of scope: dashboards, dense product UI, data tables, multi-step forms, admin panels.
+
 ### Repo
 
 - `taste-skill` (install name `design-taste-frontend`) is now **v2 (experimental)**. The previous v1 is preserved as `taste-skill-v1` (install name `design-taste-frontend-v1`).
 - New `CHANGELOG.md` (this file).
+- `web-design-guidelines` registered in `README.md`, `skills/llms.txt`, and `skill.sh`.
 
 ---
 

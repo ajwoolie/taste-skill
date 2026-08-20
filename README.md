@@ -124,6 +124,7 @@ The `Install name` column is the exact value you pass to `--skill`.
 | **minimalist-skill** | `minimalist-ui` | Editorial product UI (Notion/Linear vibes), restrained palette, crisp structure. |
 | **brutalist-skill** | `industrial-brutalist-ui` | Hard mechanical language: Swiss type, sharp contrast, experimental layout. |
 | **stitch-skill** | `stitch-design-taste` | Google Stitch-compatible rules, including optional `DESIGN.md` export format. |
+| **web-design-guidelines** | `web-design-guidelines` | Style-agnostic standards floor: layout, spacing, type scale, contrast, states, forms, data tables, motion, accessibility (WCAG 2.2 AA), performance budgets. BUILD or AUDIT mode. Covers dashboards and product UI. |
 
 ### Image generation skills
 
@@ -143,6 +144,7 @@ These produce design images only (no code). Use with ChatGPT Images, Codex image
 - Use **image-to-code-skill** for image → analyze → code website workflows. 
 - Use **redesign-skill** to improve an existing codebase instead of greenfield styling. 
 - Add **soft-skill**, **minimalist-skill**, or **brutalist-skill** when the visual direction is already chosen. 
+- Add **web-design-guidelines** on top of any of the above when you want the measurable floor enforced (contrast, focus, states, reflow, budgets), or when the surface is a dashboard, data table, or multi-step form. It also runs standalone as an audit pass. 
 - Add **output-skill** if the agent keeps truncating output. 
 - Use **imagegen-frontend-web**, **imagegen-frontend-mobile**, or **brandkit** when the deliverable is **images** (comps, flows, identity boards), then pass results to your coding agent.
 
