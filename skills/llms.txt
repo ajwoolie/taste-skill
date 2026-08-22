@@ -11,3 +11,4 @@ output-skill: Prevents AI from being lazy, skipping code blocks, or using placeh
 minimalist-skill: Enforces clean, editorial-style interfaces (Notion/Linear style) with strict monochrome palettes.
 brutalist-skill: Raw mechanical interfaces, Swiss typography, extreme scale contrast. (Beta)
 stitch-skill: Google Stitch-compatible semantic design rules for premium AI UI generation.
+web-design-guidelines: Style-agnostic standards floor for any interface, including the dashboards, data tables, and multi-step forms other skills put out of scope. Measurable rules for layout, spacing, type scale, contrast, interactive states, motion, accessibility (WCAG 2.2 AA), and performance budgets, plus BUILD and AUDIT modes and a pre-ship checklist. Pairs with any aesthetic skill.
